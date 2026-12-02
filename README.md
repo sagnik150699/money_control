@@ -41,7 +41,7 @@ License
 This project is licensed under the MIT License. See the LICENSE file for more details.
 
 ## Contact
-Sagnik Bhattacharya - sagnikbhattacharya@codingliquids.com
+Sagnik Bhattacharya
 
 ## Project Link: https://github.com/sagnik150699/complete-budget-app
 
